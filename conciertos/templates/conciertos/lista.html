@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Conciertos</title>
+</head>
+<body>
+    <h1>🎶 Lista de Conciertos</h1>
+    <ul>
+        {% for concierto in conciertos %}
+            <li>
+                <strong>{{ concierto.nombre }}</strong> - {{ concierto.fecha }} - {{ concierto.lugar }} - ${{ concierto.precio }}
+            </li>
+        {% empty %}
+            <li>No hay conciertos disponibles.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
